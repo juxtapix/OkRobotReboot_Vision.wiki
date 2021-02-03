@@ -117,7 +117,7 @@ Classes will be a mixture of synchronous lectures, workshops, pinups, discussion
 This class it is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 
 #### COURSE SCHEDULE
-The course will meet once (1) time per week, on Wednesdays, for two hours and thirty minutes (2:30) for a total of 14 weeks.
+The course will meet once (1) time per week, on Wednesdays, for two hours of synchronous lectures (2:00) for a total of 14 weeks.
 
 #### ASSIGNMENTS & DELIVERABLES
 There will be regular deliverables that are relevant to the class material. Your process must be documented (written description, photos, screenshots, screen recording and video all qualify based on the assignment) on the class blog. Each deliverable is due by class time one week after they are assigned unless stated otherwise.
