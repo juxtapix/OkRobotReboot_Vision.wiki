@@ -67,11 +67,11 @@ In this class, students will be introduced to Arduino Nano BLE Sense, Google Tea
 - Pin-up
 - Guest Speaker
 
-#### #11: Actuators & Robotics (04/21/2021)
+#### #11: Actuators & Robotics (04/14/2021)
 - Actuators   
 - Final project proposal
 
-#### #12: Aesthetics & Politics (04/14/2021)
+#### #12: Aesthetics & Politics (04/21/2021)
 - Aesthetics & Politics
 - OpenMV
 - Machine Vision in Microcontrollers
