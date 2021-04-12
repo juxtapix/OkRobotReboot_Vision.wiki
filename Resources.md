@@ -106,9 +106,7 @@ Materials:
    - <a href=http://www.mcmaster.com/#rubber-raw-materials>rubber</a>   
    - <a href=http://www.mcmaster.com/#foam-rubber-raw-materials>foam</a>   
    - <a href=https://www.mcmaster.com/garolite>garolite</a>   
-   - <a href=https://www.apawood.org/i-joist>wood</a>   
-   - <a href=https://plaster.com/product/usg-hydro-stone-super-x/>cement</a>   
-   - <a href=https://www.aremco.com>ceramic</a>     
+   - <a href=https://www.apawood.org/i-joist>wood</a>      
 
 Frames:
 
