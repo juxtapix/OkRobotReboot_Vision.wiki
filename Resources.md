@@ -179,7 +179,7 @@ http://507movements.com/
 Introduction to Mechanisms (CMU)   
 https://www.cs.cmu.edu/~rapidproto/mechanisms/tablecontents.html
 
-Mechanims Simulations by Nguyen Duc Thang    
+Mechanisms Simulations by Nguyen Duc Thang    
 https://www.youtube.com/user/thang010146/videos
 
 Compliant Mechanisms / Flexures     
