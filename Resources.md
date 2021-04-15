@@ -96,6 +96,7 @@ Hobby Robot Kits and Parts:
 - https://www.servocity.com/
 - https://www.robotshop.com/
 - https://www.sparkfun.com/
+- https://www.adafruit.com
 
 
 ### Prototyping Materials
