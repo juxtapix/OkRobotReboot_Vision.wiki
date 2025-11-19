@@ -1,4 +1,4 @@
-# Ok Robot Reboot [IMA]
+# Ok Robot Reboot [Vision]
 
 Pedro Oliveira   
 pedro.itp(at)nyu.edu   
