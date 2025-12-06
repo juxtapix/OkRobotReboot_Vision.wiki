@@ -4,7 +4,7 @@ Pedro Oliveira
 pedro.itp(at)nyu.edu   
 [Office hours](https://itp.nyu.edu/help/in-person-help/office-hours/)   
 NYU IMA, Fall 2020   
-**Wednesday 06:00 - 8:00 PM EST**    
+** Tuesday 06:00 - 8:00 PM EST**    
 
 <br>
 
