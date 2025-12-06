@@ -3,8 +3,8 @@
 Pedro Oliveira   
 pedro.itp(at)nyu.edu   
 [Office hours](https://itp.nyu.edu/help/in-person-help/office-hours/)   
-NYU IMA, Fall 2020   
-** Tuesday 06:00 - 8:00 PM EST**    
+NYU ITP, Spring 2026   
+**Tuesday 6:00pm to 8:30pm PM EST**    
 
 <br>
 
@@ -17,69 +17,39 @@ From HAL 9000 to early automatons, this class presents an overview of history, m
 
 Discussions and explorations will emphasize the cultural, political, and technical aspects. Over the course of the semester, students will interrogate and deconstruct examples of Robots (in sci-fi, popular culture, art installations, assistive tech, connected devices), and design their own systems by appropriating existing technologies.
 
-In this class, students will be introduced to Arduino Nano BLE Sense, Google Teachable Machines, AIY kit, OpenMV cam, and Actuators.
-
-:warning: **NOTE: This Syllabus was updated for remote instruction**   
+In this 7-week class, students will be introduced to Computer Vision concepts (Image Tracking, Image Recognition, ML), as well as the ESP32, Google Teachable Machines, OpenMV, and the AIY kit - VISION. 
 
 <br>
 
 ## Syllabus
 
-#### #1: Introduction (02/03/2021)
+#### #1: Introduction
 - Goals and Requirements
 - Formula of Computation
 - Lecture: Robots before computers as we know
 - Robotic Interfaces, BOTs, and Automatons
 
-#### #2: Text to Speech (02/10/2021)
-- Intro to Voice Interfaces
-- Speech Synthesis
+#### #2: Image Processing
+- Intro to Image Processing
+- Pixel Manipulation
 
-#### #3: Speech to Text (02/17/2021)
-- Speech Recognition
-- Expectation and Accuracy
+#### #3: Computer Vision
+- Computer Vision
+- Tracking, Detection, Optical Flow
+- OpenCV
 - Discussion: Design challenges
 
-#### #4: Art & Robots (02/24/2021)
+#### #4: Art & Robots
 - Robotic Art
-- Guest Speaker
 
-#### #5: Artificial Intelligence + Voice (03/03/2021)
-- Voice Ai
-- Machine Learning + P5
-
-#### #6: PComp (03/10/2021)
-- PComp Review
+#### #5: Artificial Intelligence + Vision
+- Machine Vision & AI
 - Machine Learning + Physical Computing
 
-#### #7: Midterm (03/17/2021)
-- Midterm Presentation
+#### #6: AIY Kit Vision
+- AIY Kit Vision (Raspberry Pi)
 
-#### #8: Designing Intelligence (03/24/2021)
-- Bio-inspired robotic intelligence
-- Prototyping Resources  
-
-#### #9: Machine Vision (03/31/2021)
-- Intro to Machine Vision
-- Machine Vision & Actuators
-
-#### #10: Pin-up and Guest Speaker  (04/07/2021)
-- Pin-up
-- Guest Speaker
-
-#### #11: Actuators & Robotics (04/14/2021)
-- Actuators   
-- Final project proposal
-
-#### #12: Aesthetics & Politics (04/21/2021)
-- Aesthetics & Politics
-- OpenMV
-- Machine Vision in Microcontrollers
-
-#### #13: Work Session (04/28/2021)
-- In-Class work / help session
-
-#### #14: Critique (05/05/2021)
+#### #7: Final
 - Final Presentation and Critique
 
 
@@ -102,11 +72,12 @@ The department has all required commercial software installed on laptops availab
 #### GRADING AND ATTENDANCE
 
 30% Participation   
-40% Assignments   
-10% Documentation & Process  
-20% Final Project  
+50% Assignments   
+20% Documentation & Process   
 
-At most two (2) unexcused absences will be tolerated without effect to your grade.  Any more than two (2) unexcused absences will result a lowering of your final grade by one whole grade for each unexcused absence.  For example, three (3) unexcused absences will result in your highest possible grade being a B instead of an A.  Four (4) unexcused absences will result in your highest possible grade being a C and so on.  Six (6) unexcused absences would result in an automatic F for the course.  Two (2) late arrivals will count for one (1) absence.
+At most two (1) unexcused absences will be tolerated without effect to your grade. Any more than two (1) unexcused absences will result in a lowering of your final grade. Two (2) late arrivals will count for one (1) absence.
+
+Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-policies/pass-fail) which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
 #### PARTICIPATION
 This class will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
@@ -114,11 +85,14 @@ This class will be highly participatory. You are expected to contribute to discu
 #### TEACHING STYLE
 Classes will be a mixture of synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
 
+#### TERMINOLOGY   
+The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](Terminology) 
+
 #### INCLUSIVITY
-This class it is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
+This class is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
 
 #### COURSE SCHEDULE
-The course will meet once (1) time per week, on Wednesdays, for two hours of synchronous lectures (2:00) for a total of 14 weeks.
+The course will meet once (1) time per week, on Wednesdays, for two hours and thirty minutes (2:30) for a total of 14 weeks.
 
 #### ASSIGNMENTS & DELIVERABLES
 There will be regular deliverables that are relevant to the class material. Your process must be documented (written description, photos, screenshots, screen recording and video all qualify based on the assignment) on the class blog. Each deliverable is due by class time one week after they are assigned unless stated otherwise.
