@@ -58,5 +58,7 @@ npm install ws
 
 And you should see a new folder called `node_modules` appears in your working directory. Now you will have no problem running the code.
 
-## Credits
+<br>
+
+### Credits
 by [Jason Tse](https://github.com/jasontsemf/), Graduate Assistant - IMA_OkRobotReboot_2021, 02/14/2021
