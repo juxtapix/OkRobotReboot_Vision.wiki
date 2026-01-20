@@ -1,5 +1,6 @@
 ## [Syllabus](Home)
+---
 ### [Resources](Resources)
-### [Resources Node](Resources_Node)
-### [Resources Python](Resources_Python)
+### [Resources_Node](Resources_Node)
+### [Resources_Python](Resources_Python)
 ### [Terminology](Terminology)
