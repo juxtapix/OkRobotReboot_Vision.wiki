@@ -1,1 +1,2 @@
 ## [Syllabus](Home)
+### [Terminology](Terminology)
