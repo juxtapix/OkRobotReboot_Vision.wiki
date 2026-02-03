@@ -3,6 +3,8 @@
 ## [Class 02](02.-Image-Processing)
 ## [Class 03](03.-Computer-Vision)
 
+## [Blogs](blogs)
+
 ### [Resources](Resources)
 ### [Resources_Node](Resources_Node)
 ### [Resources_Python](Resources_Python)
