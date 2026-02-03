@@ -4,4 +4,6 @@
 ## [Class 03](03.-Computer-Vision)
 
 ### [Resources](Resources)
+### [Resources_Node](Resources_Node)
+### [Resources_Python](Resources_Python)
 ### [Terminology](Terminology)
