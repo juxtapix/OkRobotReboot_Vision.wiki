@@ -3,7 +3,7 @@
 ## [Class 02](02.-Image-Processing)
 ## [Class 03](03.-Computer-Vision)
 ## [Class 04](04.-Robotic-Art)
-## [Class 05](05.-Designing Intelligence)
+## [Class 05](05.-Designing-Intelligence)
 
 ## [Blogs](blogs)
 
