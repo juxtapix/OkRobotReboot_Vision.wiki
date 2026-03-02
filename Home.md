@@ -42,11 +42,11 @@ In this 7-week class, students will be introduced to Computer Vision concepts (I
 #### #4: Art & Robots
 - Robotic Art
 
-#### #5: Artificial Intelligence + Vision
-- Machine Vision & AI
+#### #5: Designing Intelligence
+- BEAM Bots
 - Machine Learning + Physical Computing
 
-#### #6: AIY Kit Vision
+#### #6: Artificial Intelligence + Vision
 - AIY Kit Vision (Raspberry Pi)
 
 #### #7: Final
