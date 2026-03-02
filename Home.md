@@ -47,6 +47,7 @@ In this 7-week class, students will be introduced to Computer Vision concepts (I
 - Machine Learning + Physical Computing
 
 #### #6: Artificial Intelligence + Vision
+- OpenMV
 - AIY Kit Vision (Raspberry Pi)
 
 #### #7: Final
